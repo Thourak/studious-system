@@ -585,5 +585,6 @@ for name in ("client-id-ts", "client-secret-ts"):
 
 - `README.md` : état d'avancement, décisions, comportement hérité, règles de développement, exploitation.
 - `DOC/CONFORMITE_TST_6.md` : conformité aux demandes, indépendance, préparation à la production.
+- `DOC/DEPLOIEMENT_FABRIC_TST_6.md` : plan de déploiement par environnement (nouveau dépôt à 3 branches, promotion par pipeline de déploiement Fabric, identités et droits) ; préparation, rien n'a été exécuté ; remplace l'étape B du paragraphe 4 si ce mode est retenu.
 - `DOC/README/*.md` : une fiche par item (règle R21).
 - `LOCAL_TESTS/` : contrôles et tests lancés sur le poste (`verify_static.py`, `test_notify_html.py`, `test_reference_import.py`).
